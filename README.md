@@ -1,5 +1,7 @@
 # Daily Cash Closing Tool
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Opening cash + receipts − payments = expected closing cash. Enter denomination counts to tally the physical cash; the tool reports short / excess against the expected figure.
 
 ## Run
